@@ -1,0 +1,114 @@
+/* ---------- Base Styles ---------- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #222;
+  color: #ddd;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Header ---------- */
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: #111;
+}
+
+header h1 {
+  margin: 10px 0;
+  font-size: 36px;
+  color: #fff;
+}
+
+.top-bar {
+  font-size: 14px;
+  color: #aaa;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #fff;
+}
+
+/* ---------- Cards Section ---------- */
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+}
+
+.card {
+  background: #333;
+  width: 220px;
+  border-radius: 8px;
+  text-align: center;
+  padding-bottom: 15px;
+  box-shadow: 0 0 10px #000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px #555;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px 8px 0 0;
+}
+
+.card h2 {
+  color: #fff;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #bbb;
+  margin: 0 10px;
+}
+
+/* ---------- Bottom Section ---------- */
+.bottom {
+  text-align: center;
+  background: #111;
+  padding: 30px;
+}
+
+.bottom h3 {
+  color: #fff;
+  font-size: 22px;
+}
+
+.bottom button {
+  background: #444;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.bottom button:hover {
+  background: #666;
+}
